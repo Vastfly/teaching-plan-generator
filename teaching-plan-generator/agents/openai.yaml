@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI家教备课教案生成器"
+  short_description: "根据科目、年级、主题、学生水平和时长生成5000字以上家教Word教案。"
+  default_prompt: "请使用本 Skill，根据我提供的科目、年级、课程主题、学生水平和授课时长，生成可直接授课的专业教案，并导出为 .docx 文件。"
